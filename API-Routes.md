@@ -9,13 +9,23 @@ For a new food entry into the log, the `request.body` should be structured as fo
 
 ```json
 {
-"userID": "USERIDHERE",
-"keyword": "food",
-"timestamp": "2024-04-04T22:38:21Z"
-"food": [
- "foodID": "NAME OF FOOD",
-]
-
+    "userID": "USERID",
+    "timestamp": "2024-04-01T22:38:21Z",
+    "keyword": "food",
+    "food": {
+        "name": "Macaroni",
+        "foodQuantity": 140,
+        "calcium": 14,
+        "carbohydrates": 41,
+        "fat": 762,
+        "fibre": 3.4,
+        "iron": 1.1,
+        "potassium": 0,
+        "protein": 8.5,
+        "sodium": 4.5,
+        "sugar": 1.1,
+        "vitamins": 1
+    }
 }
 ```
 
