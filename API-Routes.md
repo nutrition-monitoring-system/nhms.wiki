@@ -44,7 +44,7 @@ For a new water entry into the log, the `request.body` should be structured as f
     "water": {
         "waterAmount": 500
     }
-}
+
 
 }
 ```
