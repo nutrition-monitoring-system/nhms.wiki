@@ -33,17 +33,18 @@ If the foodID cannot be found, then the request will fail, *unless* a food name 
 
 ### Water Entry
 
-For a new water entry into the log, the `request.body` should be structured as follows, noting the `waterQuantity` is defined in millilitres:
+For a new water entry into the log, the `request.body` should be structured as follows, noting the `waterAmount` is defined in millilitres:
 
 
 ```json
 {
-"userID": "USERIDHERE",
-"keyword": "water",
-"timestamp": "2024-04-02T22:38:21Z"
-"water": [
- "waterQuantity": 500
-]
+    "userID": "USERID",
+    "timestamp": "2024-04-01T22:38:21Z",
+    "keyword": "water",
+    "water": {
+        "waterAmount": 500
+    }
+}
 
 }
 ```
