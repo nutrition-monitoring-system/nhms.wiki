@@ -44,7 +44,21 @@ For a new water entry into the log, the `request.body` should be structured as f
     "water": {
         "waterAmount": 500
     }
-
-
 }
 ```
+
+### Symptom Entry
+
+For a new symptom log, the `request.body` should be structured as below:
+```json
+{
+    "userID": "USERID",
+    "timestamp": "2024-04-01T22:38:21Z",
+    "keyword": "symptom",
+    "symptom": {
+        "name": "NAME OF SYMPTOM",
+        "intensity": 6
+    }
+}
+```
+
